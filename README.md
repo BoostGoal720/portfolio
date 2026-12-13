@@ -1,4 +1,4 @@
-# Frunco Ruiz Portfolio
+# Portfolio
 
 A full-stack personal portfolio and content platform for presenting services, experience, projects, and case studies. It includes a responsive public portfolio, an admin dashboard, and an AI-powered visitor assistant.
 
